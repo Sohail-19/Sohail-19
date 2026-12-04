@@ -2,10 +2,6 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sohail-19"><img src="https://www.gitskins.com/api/section/hero?username=sohail-19&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F165275616%3Fu%3Df59efcfd255699195e2d03ea526e989d3ff159f4%26v%3D4" alt="sohail-19 hero visual" /></a>
 </p>
 
-<p align="center"><b>Sohail Akhtar</b> · Full-stack Developer<br/><sub>Building in public on GitHub.</sub></p>
-
-<p align="center"><a href="https://github.com/sohail-19">GitHub</a></p>
-
 <details open>
 <summary><b>📌 Top projects</b></summary>
 <br/>
